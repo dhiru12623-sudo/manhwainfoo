@@ -1,0 +1,111 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>practice</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+   
+    .topnav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 50px;
+      background-color:#040714;
+      display: flex;
+      align-items: center;
+      padding: 0 15px;
+      color: white;
+    
+    }
+    .topnav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+      text-align: center;
+    }
+    .topnav a:hover {
+      text-decoration: underline;
+    }
+    .top-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
+
+       .fire-text {
+        font-family: 'Arial', sans-serif;
+        font-size: 80px;
+        color: #040714; 
+        text-align: center;
+    }
+
+    
+    .layout {
+      display: flex;
+      margin-top: 50px; 
+      min-height: calc(100vh - 50px);
+    }
+
+   
+    .sidebar {
+      width: 200px;
+      background-color: #081028;
+      padding: 15px;
+    }
+    .sidebar a {
+      display: block;
+      color: #fffdfd;
+      text-decoration: none;
+      padding: 8px;
+      ;
+    }
+    .sidebar a:hover {
+      background-color: #66e0ff;
+      border-radius: 20px;
+    }
+    .profile{display:flex;align-items:center;gap:8px}
+    .avatar{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#7c3aed,#06b6d4);display:inline-grid;place-items:center;color:#071022;font-weight:700}
+   
+   .icon-btn{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px;border-radius:8px;color:var(--muted);cursor:pointer}
+    
+    .main {
+      flex: 1;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="topnav">
+    <a href="manhwaintro.html">Manhwa</a>
+    <a href=""></a>
+    <a href="">Genre</a>
+<div class="top-actions">
+      <button class="icon-btn" title="Search">🔍</button>
+      <div class="profile">
+        <div class="avatar" aria-hidden="true">S</div>
+        <div style="text-align:right">
+          <div style="font-size:13px">Shrutika</div>
+          <div style="font-size:11px;color:var(--muted)">Kawale</div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+  <div class="layout">
+    <div class="sidebar">
+      <a href="">Dashboard</a>
+      <a href="http://127.0.0.1:5500/GCF%20PRACTICE/yuvi.html">Profile</a>
+      <a href="http://127.0.0.1:5500/GCF%20PRACTICE/yuvi.html">Settings</a>
+    </div>
+    <div class="main">
+      <h1> Hi i am Shrutika kawale</h1>
+      <p>Welcome to my personal portfolio! i am a passionate learner and aspiring developer</p>
+    </div>
+  </div>
+
+</body>
+</html>
